@@ -6,9 +6,7 @@ test ('multiple windows ', async ({page}) => {
     const popupPromise = page.waitForEvent('popup');
     await page.getByText('Click Here').click();
     await popupPromise;
-    // const newPage = await popupPromise;
-    // await newPage.waitForLoadState();
-
+    
     const totalPages = page.context().pages();
     const newPage =  totalPages[1];
     console.log(`Total Pages: ${totalPages.length}`)

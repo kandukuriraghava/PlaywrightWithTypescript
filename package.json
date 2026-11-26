@@ -19,6 +19,7 @@
     "@types/xlsx": "^0.0.35"
   },
   "dependencies": {
+    "@faker-js/faker": "^10.6.0",
     "csv-parse": "^7.0.3",
     "xlsx": "^0.18.5"
   }
